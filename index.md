@@ -39,6 +39,6 @@ You may stop using the app at any time. We may suspend or terminate access for v
 We may update these Terms; we’ll post the new effective date above.
 
 ## 11. Contact
-Questions about these Terms? Email **admin@concretplans.com**.
+Questions about these Terms? Email **support@concretplans.com**.
 
 See also our [Privacy Policy](/Privacy-Policy/).
